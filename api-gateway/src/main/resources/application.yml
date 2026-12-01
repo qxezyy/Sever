@@ -6,8 +6,8 @@ spring:
   cloud:
     gateway:
       httpclient:
-        connect-timeout: 2000
-        response-timeout: 35s
+        connect-timeout: 60000 
+        response-timeout: 60s       
       routes:
         - id: users
           uri: lb://user-service
@@ -51,7 +51,7 @@ resilience4j:
   timelimiter:
     configs:
       default:
-        timeoutDuration: 35s
+        timeoutDuration: 60s 
   circuitbreaker:
     configs:
       default:

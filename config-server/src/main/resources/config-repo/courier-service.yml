@@ -9,6 +9,9 @@ eureka:
   instance:
     prefer-ip-address: false
     hostname: "${EUREKA_HOSTNAME:localhost}"
+    secure-port-enabled: true         
+    non-secure-port-enabled: false    
+    secure-port: 443                 
     lease-renewal-interval-in-seconds: 5
   client:
     registry-fetch-interval-seconds: 5
