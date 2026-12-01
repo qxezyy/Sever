@@ -4,7 +4,9 @@ spring:
   application:
     name: user-service
   config:
-    import: "configserver:http://localhost:8888"
+    # Используем переменную CONFIG_SERVER_URL, а если ее нет (локально) - идем на localhost.
+    # optional: позволяет сервису запуститься, даже если config-server недоступен
+    import: "optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}"
   datasource:
     url: "${DB_URL:jdbc:h2:file:./local-data/users;MODE=PostgreSQL;AUTO_SERVER=TRUE}"
     username: "${DB_USER:sa}"
@@ -17,12 +19,14 @@ spring:
 eureka:
   instance:
     prefer-ip-address: false
-    hostname: localhost
+    # В Render hostname: localhost будет работать неправильно, лучше завязать на переменную
+    hostname: "${EUREKA_HOSTNAME:localhost}"
     lease-renewal-interval-in-seconds: 5
   client:
     registry-fetch-interval-seconds: 5
     service-url:
-      defaultZone: "http://localhost:8761/eureka/"
+      # То же самое для Eureka: берем URL из переменной EUREKA_URL
+      defaultZone: "${EUREKA_URL:http://localhost:8761/eureka/}"
 management:
   endpoint:
     health:
