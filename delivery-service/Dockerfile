@@ -31,4 +31,4 @@ COPY --from=build /app/delivery-service/target/*.jar app.jar
 EXPOSE 8082
 
 # Команда для запуска
-ENTRYPOINT ["java", "-jar", "app.jar"]
+ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75.0", "-XX:+UseSerialGC", "-Djava.security.egd=file:/dev/./urandom", "-jar", "app.jar"]

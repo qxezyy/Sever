@@ -1,18 +1,26 @@
 server:
-  port: ${PORT:8083} 
+  port: ${PORT:8083}
 spring:
   jpa:
     hibernate:
       ddl-auto: update
     open-in-view: false
+  datasource:
+    url: "${DB_URL}"
+    username: "${DB_USER}"
+    password: "${DB_PASSWORD}"
+    driver-class-name: "${DB_DRIVER}"
+    hikari:
+      maximum-pool-size: 2
+      minimum-idle: 1
 eureka:
   instance:
     prefer-ip-address: false
     hostname: "${EUREKA_HOSTNAME:localhost}"
-    secure-port-enabled: true
+    instance-id: "${spring.application.name}:${server.port}"
     non-secure-port-enabled: true
-    secure-port: 443
-    non-secure-port: 80
+    non-secure-port: ${server.port}
+    secure-port-enabled: false
     lease-renewal-interval-in-seconds: 5
   client:
     registry-fetch-interval-seconds: 5

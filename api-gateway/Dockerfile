@@ -25,4 +25,4 @@ COPY --from=build /app/api-gateway/target/*.jar app.jar
 # Укажите правильный порт (обычно 8080)
 EXPOSE 8080
 
-ENTRYPOINT ["java", "-jar", "app.jar"]
+ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75.0", "-XX:+UseSerialGC", "-Djava.security.egd=file:/dev/./urandom", "-jar", "app.jar"]
