@@ -16,7 +16,7 @@ spring:
     open-in-view: false
 eureka:
   instance:
-    prefer-ip-address: false
+    prefer-ip-address: true
     hostname: "${EUREKA_HOSTNAME:localhost}"
     lease-renewal-interval-in-seconds: 5
   client:

@@ -18,7 +18,7 @@ spring:
     open-in-view: false
 eureka:
   instance:
-    prefer-ip-address: false
+    prefer-ip-address: true
     # В Render hostname: localhost будет работать неправильно, лучше завязать на переменную
     hostname: "${EUREKA_HOSTNAME:localhost}"
     lease-renewal-interval-in-seconds: 5
