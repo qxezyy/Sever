@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Malformed path parameter returns 400",
+    "Swagger and OpenAPI respond on 8081",
+    "Swagger and OpenAPI respond on 8082",
+    "Swagger and OpenAPI respond on 8083",
+    "Independent QR decoder recovers exact passport URL",
+    "Decoded QR opens existing public passport without secret code",
+    "Active restart fixture is moving"
+  ],
+  "external": {
+    "geocoder": true,
+    "routing": true
+  }
+}

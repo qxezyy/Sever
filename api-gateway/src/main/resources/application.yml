@@ -1,0 +1,65 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      httpclient:
+        connect-timeout: 2000
+        response-timeout: 35s
+      routes:
+        - id: users
+          uri: lb://user-service
+          predicates: [ Path=/users/** ]
+          filters:
+            - StripPrefix=1
+            - name: CircuitBreaker
+              args:
+                name: usersCircuit
+                fallbackUri: forward:/fallback/users
+                statusCodes: [500, 502, 503, 504]
+        - id: deliveries
+          uri: lb://delivery-service
+          predicates: [ Path=/deliveries/** ]
+          filters:
+            - StripPrefix=1
+            - name: CircuitBreaker
+              args:
+                name: deliveriesCircuit
+                fallbackUri: forward:/fallback/deliveries
+                statusCodes: [500, 502, 503, 504]
+        - id: couriers
+          uri: lb://courier-service
+          predicates: [ Path=/couriers/** ]
+          filters:
+            - StripPrefix=1
+            - name: CircuitBreaker
+              args:
+                name: couriersCircuit
+                fallbackUri: forward:/fallback/couriers
+                statusCodes: [500, 502, 503, 504]
+eureka:
+  instance:
+    prefer-ip-address: false
+    hostname: localhost
+  client:
+    registry-fetch-interval-seconds: 2
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+resilience4j:
+  timelimiter:
+    configs:
+      default:
+        timeoutDuration: 35s
+  circuitbreaker:
+    configs:
+      default:
+        slidingWindowSize: 10
+        minimumNumberOfCalls: 5
+        waitDurationInOpenState: 5s
+management:
+  endpoints:
+    web:
+      exposure:
+        include: [health, info, metrics, gateway, circuitbreakers]

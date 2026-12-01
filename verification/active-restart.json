@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Active trip resumes from saved leg after JVM restart",
+    "Vehicle does not reset to the start or advance through offline time"
+  ],
+  "savedElapsed": 28.764000000000006,
+  "restoredElapsed": 28.842000000000006,
+  "delta": 0.0779999999999994
+}

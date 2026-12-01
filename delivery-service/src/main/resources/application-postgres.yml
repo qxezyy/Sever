@@ -1,0 +1,9 @@
+spring:
+  config:
+    activate:
+      on-profile: postgres
+  datasource:
+    url: "${DB_URL:jdbc:postgresql://localhost:5433/sever_orders}"
+    username: "${DB_USER:sever}"
+    password: "${DB_PASSWORD:sever_dev}"
+    driver-class-name: org.postgresql.Driver

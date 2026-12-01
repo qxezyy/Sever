@@ -1,0 +1,6 @@
+{
+  "checks": [
+    "Real courier service outage returns friendly 503 through Circuit Breaker",
+    "Other business services remain available during outage"
+  ]
+}

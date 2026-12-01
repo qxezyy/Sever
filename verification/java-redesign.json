@@ -1,0 +1,29 @@
+{
+  "tests": 21,
+  "suites": [
+    {
+      "name": "ru.delivery.order.RoadMovementTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "ru.delivery.order.TrafficRoutingTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "ru.delivery.order.AuthChecksTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "ru.delivery.order.TripTimingTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ru.delivery.order.RoadMovementTest",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "ru.delivery.order.AuthChecksTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  }
+]

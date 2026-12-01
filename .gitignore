@@ -1,0 +1,23 @@
+run/
+*.jar
+*.war
+.idea/
+target/
+**/target/
+logs/
+local-data/
+**/local-data/
+.service-pids
+.launcher.lock
+.verification-state.json
+*.mv.db
+*.trace.db
+
+# Local map provider keys
+frontend-vue/.env.local
+
+frontend-vue/node_modules/
+.session-secret
+.launcher-run-id
+.stop-request
+__pycache__/

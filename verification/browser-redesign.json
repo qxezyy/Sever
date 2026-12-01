@@ -1,0 +1,97 @@
+{
+  "date": "2026-10-23",
+  "checks": [
+    {
+      "name": "Dispatcher plans two cargos on real road geometry",
+      "passed": true
+    },
+    {
+      "name": "Customer sees delivery ETA beyond the next pickup",
+      "passed": true
+    },
+    {
+      "name": "Courier sees next-stop timer",
+      "passed": true
+    },
+    {
+      "name": "All roles use one server trip and delivery estimates",
+      "passed": true
+    },
+    {
+      "name": "No configured provider is not presented as live traffic",
+      "passed": true
+    },
+    {
+      "name": "Vehicle advances along the road in normal time",
+      "passed": true
+    },
+    {
+      "name": "Desktop operations map fills the workspace",
+      "passed": true
+    },
+    {
+      "name": "Map expands to viewport",
+      "passed": true
+    },
+    {
+      "name": "Escape restores normal map",
+      "passed": true
+    },
+    {
+      "name": "Follow mode can be enabled",
+      "passed": true
+    },
+    {
+      "name": "Polling preserves manually selected map zoom",
+      "passed": true
+    },
+    {
+      "name": "Courier marker animates between API updates",
+      "passed": true
+    },
+    {
+      "name": "Network loss freezes vehicle and countdown",
+      "passed": true
+    },
+    {
+      "name": "Offline state is visible",
+      "passed": true
+    },
+    {
+      "name": "Breakdown pauses courier view and removes arrival clock",
+      "passed": true
+    },
+    {
+      "name": "Rescue route starts with physical handover stop",
+      "passed": true
+    },
+    {
+      "name": "Customer sees replacement approaching the parcel",
+      "passed": true
+    },
+    {
+      "name": "Both deliveries finish only after arrival and recipient code",
+      "passed": true
+    },
+    {
+      "name": "Rating is saved only for a completed delivery",
+      "passed": true
+    },
+    {
+      "name": "Homepage publishes the actual rating and review",
+      "passed": true
+    },
+    {
+      "name": "Public homepage does not expose order IDs or account email",
+      "passed": true
+    },
+    {
+      "name": "Mobile courier view has a large map without horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "No JavaScript runtime errors in three roles",
+      "passed": true
+    }
+  ]
+}

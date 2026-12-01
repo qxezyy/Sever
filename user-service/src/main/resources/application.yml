@@ -1,0 +1,33 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: user-service
+  config:
+    import: "configserver:http://localhost:8888"
+  datasource:
+    url: "${DB_URL:jdbc:h2:file:./local-data/users;MODE=PostgreSQL;AUTO_SERVER=TRUE}"
+    username: "${DB_USER:sa}"
+    password: "${DB_PASSWORD:}"
+    driver-class-name: "${DB_DRIVER:org.h2.Driver}"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+eureka:
+  instance:
+    prefer-ip-address: false
+    hostname: localhost
+    lease-renewal-interval-in-seconds: 5
+  client:
+    registry-fetch-interval-seconds: 5
+    service-url:
+      defaultZone: "http://localhost:8761/eureka/"
+management:
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: [health, info, metrics]

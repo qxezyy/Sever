@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Admin and courier login issue signed sessions",
+    "passed": true
+  },
+  {
+    "name": "Anonymous access to orders is rejected",
+    "passed": true
+  },
+  {
+    "name": "Registration and login work",
+    "passed": true
+  },
+  {
+    "name": "User cannot read other accounts or assign couriers",
+    "passed": true
+  },
+  {
+    "name": "Password and hash are never returned",
+    "passed": true
+  },
+  {
+    "name": "Quote contains actual road geometry and duration",
+    "passed": true
+  },
+  {
+    "name": "Invalid cargo, missing coordinates, unsupported country and forged owner are rejected",
+    "passed": true
+  },
+  {
+    "name": "Active order limit works",
+    "passed": true
+  },
+  {
+    "name": "Checkout price equals saved price",
+    "passed": true
+  },
+  {
+    "name": "Dimensions choose a larger vehicle",
+    "passed": true
+  },
+  {
+    "name": "Pooling saves real road distance",
+    "passed": true
+  },
+  {
+    "name": "Preview does not assign orders",
+    "passed": true
+  },
+  {
+    "name": "Combined capacity and duplicate orders are checked",
+    "passed": true
+  },
+  {
+    "name": "Pooled discount is saved on the order",
+    "passed": true
+  },
+  {
+    "name": "Cannot complete delivery before arrival",
+    "passed": true
+  },
+  {
+    "name": "Customer sees the same assigned trip",
+    "passed": true
+  },
+  {
+    "name": "Trip ETA is based on the moving leg",
+    "passed": true
+  },
+  {
+    "name": "Vehicle moves from its initial road position",
+    "passed": true
+  },
+  {
+    "name": "Breakdown freezes vehicle and ETA",
+    "passed": true
+  },
+  {
+    "name": "Replacement drives to the physical handover point",
+    "passed": true
+  },
+  {
+    "name": "Cargo stays with original courier until handover",
+    "passed": true
+  },
+  {
+    "name": "Cargo switches courier only after physical arrival",
+    "passed": true
+  },
+  {
+    "name": "Public passport hides recipient code for order 3",
+    "passed": true
+  },
+  {
+    "name": "Correct code completes order 3",
+    "passed": true
+  },
+  {
+    "name": "Public passport hides recipient code for order 4",
+    "passed": true
+  },
+  {
+    "name": "Correct code completes order 4",
+    "passed": true
+  },
+  {
+    "name": "Completed trip releases the courier",
+    "passed": true
+  },
+  {
+    "name": "Photo is saved and returned in passport",
+    "passed": true
+  },
+  {
+    "name": "History includes handover and confirmation",
+    "passed": true
+  },
+  {
+    "name": "Unassigned order can be cancelled",
+    "passed": true
+  },
+  {
+    "name": "Road closure creates an auditable incident",
+    "passed": true
+  },
+  {
+    "name": "Resolving incident resumes the trip",
+    "passed": true
+  },
+  {
+    "name": "Cancellation before pickup safely dissolves trip",
+    "passed": true
+  },
+  {
+    "name": "Support messages reach both client and dispatcher",
+    "passed": true
+  },
+  {
+    "name": "Approved application creates a linked courier account",
+    "passed": true
+  },
+  {
+    "name": "Courier profile uses actual account identity",
+    "passed": true
+  },
+  {
+    "name": "Verification state saved for restart check",
+    "passed": true
+  }
+]

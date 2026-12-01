@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "name": "Restored active trip completes normally",
+      "passed": true
+    },
+    {
+      "name": "Public fleet hides contact and account fields",
+      "passed": true
+    },
+    {
+      "name": "Rating outside one to five is rejected",
+      "passed": true
+    },
+    {
+      "name": "A 300-character review is stored without a database error",
+      "passed": true
+    },
+    {
+      "name": "Editing an existing rating does not create duplicates",
+      "passed": true
+    },
+    {
+      "name": "Another client cannot rate somebody else's delivery",
+      "passed": true
+    },
+    {
+      "name": "Undelivered orders cannot be rated",
+      "passed": true
+    },
+    {
+      "name": "Customer ETA hides another client's order IDs",
+      "passed": true
+    },
+    {
+      "name": "Cancelled trips do not publish future arrival estimates",
+      "passed": true
+    },
+    {
+      "name": "Duplicate Windows launcher leaves the original run intact",
+      "passed": true
+    }
+  ]
+}

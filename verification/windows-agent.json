@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "Agent starts an ordinary Java process",
+      "passed": true
+    },
+    {
+      "name": "A stale stop request cannot stop another run",
+      "passed": true
+    },
+    {
+      "name": "Stop request exits the JVM normally",
+      "passed": true
+    },
+    {
+      "name": "Shutdown hooks run before exit",
+      "passed": true
+    },
+    {
+      "name": "Loss of launcher heartbeat triggers JVM shutdown hooks",
+      "passed": true
+    }
+  ],
+  "nativeWindowsTested": false,
+  "runtime": "Java 17 on Linux"
+}

@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "name": "Historical trip has no next-stop action",
+      "passed": true
+    },
+    {
+      "name": "Historical map is not marked as live",
+      "passed": true
+    },
+    {
+      "name": "Map buttons use native SVG icons",
+      "passed": true
+    },
+    {
+      "name": "Final map expansion works",
+      "passed": true
+    },
+    {
+      "name": "Checkout fits both chosen points automatically",
+      "passed": true
+    },
+    {
+      "name": "Picking a new point replaces the previous address label",
+      "passed": true
+    },
+    {
+      "name": "Public QR passport still hides recipient code",
+      "passed": true
+    },
+    {
+      "name": "Public passport footer returns to the main app",
+      "passed": true
+    },
+    {
+      "name": "Final mobile courier layout fits the viewport",
+      "passed": true
+    },
+    {
+      "name": "Homepage dark theme works",
+      "passed": true
+    },
+    {
+      "name": "Final JavaScript is error-free",
+      "passed": true
+    }
+  ]
+}

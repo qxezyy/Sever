@@ -1,0 +1,74 @@
+{
+  "desktop_checks": [
+    {
+      "name": "Three separate browser accounts open the correct workspaces",
+      "passed": true
+    },
+    {
+      "name": "Polling preserves chosen orders and route preview",
+      "passed": true
+    },
+    {
+      "name": "Leaflet vehicle marker moves continuously on the map",
+      "passed": true
+    },
+    {
+      "name": "Customer and dispatcher share server trip and progress",
+      "passed": true
+    },
+    {
+      "name": "Refreshing browser preserves customer workspace and current trip",
+      "passed": true
+    },
+    {
+      "name": "Breakdown stops the same vehicle in every browser",
+      "passed": true
+    },
+    {
+      "name": "Recipient code appears only in private customer passport",
+      "passed": true
+    },
+    {
+      "name": "Parcel photo uploads and appears in passport",
+      "passed": true
+    },
+    {
+      "name": "Parcel photo opens at full size",
+      "passed": true
+    },
+    {
+      "name": "Public QR passport opens without login and hides recipient code",
+      "passed": true
+    },
+    {
+      "name": "Support conversation reaches both independent browser sessions",
+      "passed": true
+    },
+    {
+      "name": "Replacement physically reaches cargo before transfer",
+      "passed": true
+    },
+    {
+      "name": "Courier confirms order 1 through actual UI",
+      "passed": true
+    },
+    {
+      "name": "Courier confirms order 2 through actual UI",
+      "passed": true
+    },
+    {
+      "name": "Courier becomes available at the actual final position",
+      "passed": true
+    },
+    {
+      "name": "Checkout and cancellation both work through UI",
+      "passed": true
+    }
+  ],
+  "mobile": {
+    "viewport": 390,
+    "document_width": 390,
+    "table_document_width": 390,
+    "javascript_errors": []
+  }
+}

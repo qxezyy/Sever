@@ -1,0 +1,4 @@
+# Optional live traffic. Copy this file to settings.properties and enter your own key.
+# Create a Routing API key at https://developer.tomtom.com/
+# The key is read by the backend and is never sent to the browser.
+delivery.traffic.tomtom-key=
