@@ -1,5 +1,5 @@
 server:
-  port: 8083
+  port: ${PORT:8083} 
 spring:
   jpa:
     hibernate:
@@ -9,9 +9,10 @@ eureka:
   instance:
     prefer-ip-address: false
     hostname: "${EUREKA_HOSTNAME:localhost}"
-    secure-port-enabled: true         
-    non-secure-port-enabled: false    
-    secure-port: 443                 
+    secure-port-enabled: true
+    non-secure-port-enabled: true
+    secure-port: 443
+    non-secure-port: 80
     lease-renewal-interval-in-seconds: 5
   client:
     registry-fetch-interval-seconds: 5
