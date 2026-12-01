@@ -8,12 +8,12 @@ spring:
 eureka:
   instance:
     prefer-ip-address: false
-    hostname: localhost
+    hostname: "${EUREKA_HOSTNAME:localhost}"
     lease-renewal-interval-in-seconds: 5
   client:
     registry-fetch-interval-seconds: 5
     service-url:
-      defaultZone: "http://localhost:8761/eureka/"
+      defaultZone: "${EUREKA_URL:http://localhost:8761/eureka/}"
 management:
   endpoint:
     health:
