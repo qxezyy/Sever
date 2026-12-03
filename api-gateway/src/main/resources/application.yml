@@ -51,13 +51,13 @@ resilience4j:
   timelimiter:
     configs:
       default:
-        timeoutDuration: 60s 
+        timeoutDuration: 90s
   circuitbreaker:
     configs:
       default:
         slidingWindowSize: 10
         minimumNumberOfCalls: 5
-        waitDurationInOpenState: 5s
+        waitDurationInOpenState: 30s 
 management:
   endpoints:
     web:
