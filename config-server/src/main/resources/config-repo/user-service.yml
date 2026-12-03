@@ -15,7 +15,7 @@ spring:
       minimum-idle: 1
 eureka:
   instance:
-    prefer-ip-address: false
+    prefer-ip-address: true
     hostname: "${EUREKA_HOSTNAME:localhost}"
     instance-id: "${spring.application.name}:${server.port}"
     non-secure-port-enabled: true
