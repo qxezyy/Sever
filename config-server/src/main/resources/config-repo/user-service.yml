@@ -29,6 +29,9 @@ eureka:
     service-url:
       defaultZone: "${EUREKA_URL:http://localhost:8761/eureka/}"
 management:
+  health:
+    discovery:
+      enabled: false # 
   endpoint:
     health:
       show-details: always
